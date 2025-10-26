@@ -1,0 +1,15 @@
+name: ham-spam-classification
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pip:
+      - nltk
+      - spacy
+      - keybert
